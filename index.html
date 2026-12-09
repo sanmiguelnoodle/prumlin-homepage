@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生力麵｜Prum Lin</title>
+<meta name="description" content="生力麵的個人主頁。寫部落格、玩自架服務，把自己的網域一個一個補完。">
+<link rel="icon" href="/favicon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0f2f5a;
+    --yellow: #f5a800;
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --text: #1c2733;
+    --muted: #5a6b7c;
+    --border: #e3e8ee;
+    --shadow: 0 8px 32px rgba(15, 47, 90, 0.10);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1520;
+      --card: #16222f;
+      --text: #e8eef4;
+      --muted: #93a5b5;
+      --border: #24344a;
+      --shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 56px 16px 40px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Google Sans", "Noto Sans TC", sans-serif;
+  }
+  main { width: 100%; max-width: 520px; text-align: center; }
+  .avatar {
+    width: 112px; height: 112px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--yellow);
+    box-shadow: var(--shadow);
+  }
+  h1 { font-size: 34px; margin: 20px 0 4px; color: var(--navy); letter-spacing: 0.02em; }
+  @media (prefers-color-scheme: dark) { h1 { color: var(--text); } }
+  .name-en { margin: 0; color: var(--muted); font-size: 16px; letter-spacing: 0.08em; }
+  .bio { margin: 18px 0 32px; line-height: 1.8; font-size: 16px; }
+  .links { display: flex; flex-direction: column; gap: 12px; }
+  .link-card {
+    display: flex; align-items: center; gap: 14px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px 20px;
+    text-decoration: none;
+    color: var(--text);
+    text-align: left;
+    box-shadow: var(--shadow);
+    transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  .link-card:hover { transform: translateY(-2px); border-color: var(--yellow); }
+  .link-icon { font-size: 24px; line-height: 1; flex-shrink: 0; }
+  .link-title { font-weight: 700; font-size: 16px; }
+  .link-desc { color: var(--muted); font-size: 13px; margin-top: 2px; }
+  .link-arrow { margin-left: auto; color: var(--muted); flex-shrink: 0; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 13px; line-height: 1.8; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <img class="avatar" src="/avatar.jpg" alt="生力麵">
+  <h1>生力麵 🍜</h1>
+  <p class="name-en">PRUM LIN · 台北</p>
+  <p class="bio">寫部落格、玩自架服務，<br>把自己的網域一個一個補完。</p>
+
+  <nav class="links">
+    <a class="link-card" href="https://www.shungleemain.com/">
+      <span class="link-icon">📝</span>
+      <span>
+        <span class="link-title">生力麵的部落格</span>
+        <span class="link-desc" style="display:block">www.shungleemain.com</span>
+      </span>
+      <span class="link-arrow">→</span>
+    </a>
+    <a class="link-card" href="https://news.shungleemain.com/">
+      <span class="link-icon">📬</span>
+      <span>
+        <span class="link-title">訂閱電子報</span>
+        <span class="link-desc" style="display:block">有新文章時寄到你的信箱</span>
+      </span>
+      <span class="link-arrow">→</span>
+    </a>
+    <a class="link-card" href="https://github.com/sanmiguelnoodle">
+      <span class="link-icon">💻</span>
+      <span>
+        <span class="link-title">GitHub</span>
+        <span class="link-desc" style="display:block">sanmiguelnoodle</span>
+      </span>
+      <span class="link-arrow">→</span>
+    </a>
+    <a class="link-card" href="mailto:prumlin@shungleemain.com">
+      <span class="link-icon">✉️</span>
+      <span>
+        <span class="link-title">寄信給我</span>
+        <span class="link-desc" style="display:block">prumlin@shungleemain.com</span>
+      </span>
+      <span class="link-arrow">→</span>
+    </a>
+  </nav>
+
+  <footer>
+    © 2026 生力麵 · <a href="https://www.shungleemain.com/links/">友情連結</a>
+  </footer>
+</main>
+</body>
+</html>
